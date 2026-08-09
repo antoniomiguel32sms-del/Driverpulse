@@ -1,0 +1,6 @@
+{
+  "name": "DriverPulse Auto",
+  "description": "Atualizador automático de drivers com verificação de segurança WHQL, ponto de restauração e diagnóstico de hardware por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
